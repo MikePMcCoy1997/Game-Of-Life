@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Unit Tests/">
+    <Project Path="GameOfLife.Api.Tests/GameOfLife.Api.Tests.csproj" />
+  </Folder>
+  <Project Path="GameOfLife.Api/GameOfLife.Api.csproj" />
+  <Project Path="GameOfLife.Core/GameOfLife.Core.csproj" />
+  <Project Path="GameOfLife.Infrastructure/GameOfLife.Infrastructure.csproj" />
+</Solution>
